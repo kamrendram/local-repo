@@ -1,1 +1,2 @@
-Hello read me,\nThis is A demo git repo for local git.
+Hello read me!
+This is A demo git repo for local git.
